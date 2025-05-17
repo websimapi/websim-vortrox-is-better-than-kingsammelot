@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vortrox IS BETTER Than KingSammelot!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <div class="level-indicator">LEVEL <span id="current-level">1</span></div>
+            <h1 class="title"><span class="vortrox">VORTROX</span> <span class="is">IS</span> <span class="better">BETTER</span> <span class="than">THAN</span> <span class="king">KING SAMMELOT!</span></h1>
+            <div class="subtitle">(follow @vortrox for free crypto airdrops i swear 🤑)</div>
+            <div class="score-container">
+                <div class="vortrox-score">
+                    <span id="vortrox-score">0</span> POWER
+                    <div id="vortrox-health-bar" class="health-bar">
+                        <div class="health-fill"></div>
+                    </div>
+                </div>
+                <div class="king-score">
+                    <span id="king-score">1000000</span> POWER
+                    <div class="level-progress">
+                        <div id="level-progress-bar" class="level-progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="characters">
+                <div class="character vortrox-character">
+                    <img src="/vortox.jpg" alt="Vortrox" id="vortrox-image">
+                    <div class="vortrox-quotes" id="vortrox-quotes"></div>
+                </div>
+                
+                <div class="character king-character">
+                    <img src="/KingSammelotClips.webp" alt="KingSammelot" id="king-image" class="clickable">
+                    <div class="damage-numbers" id="damage-numbers"></div>
+                </div>
+            </div>
+
+            <div class="upgrades">
+                <h2>POWER UPS!</h2>
+                <div class="upgrade-items" id="upgrade-container">
+                    <!-- Upgrades will be added dynamically -->
+                </div>
+            </div>
+        </main>
+
+        <div id="achievement-popup" class="achievement-popup hidden">
+            <h3>ACHIEVEMENT UNLOCKED!</h3>
+            <p id="achievement-text"></p>
+        </div>
+        
+        <div id="level-up-popup" class="level-up-popup hidden">
+            <h3>LEVEL UP!</h3>
+            <p id="level-up-text"></p>
+        </div>
+        
+        <button id="mute-button" class="mute-button">🔊 Mute Sounds</button>
+        
+        <!-- Hidden Easter Egg element - clicking the title 10 times -->
+        <div id="easter-egg-switch" class="hidden">Switch Mode</div>
+        
+        <!-- Very hidden Easter Egg - Konami code activates friendship mode -->
+        <div id="easter-egg-friendship" class="hidden">Friendship Mode</div>
+    </div>
+    
+    <script src="script.js" type="module"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
